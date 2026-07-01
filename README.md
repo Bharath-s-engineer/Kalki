@@ -73,55 +73,7 @@ Throughout the project, the focus will be on:
 - Python packaging
 - Development workflow
 
----
 
-# 📁 Project Structure
-
-kalki/
-│
-├── configs/
-│   └── development.yaml
-│
-├── data/
-│   └── .gitkeep
-│
-├── docs/
-│   ├── architecture.md
-│   └── roadmap.md
-│
-├── models/
-│   └── .gitkeep
-│
-├── notebooks/
-│
-├── scripts/
-│
-├── storage/
-│   └── logs/
-│       └── kalki.log
-│
-├── src/
-│   └── kalki/
-│       ├── __init__.py
-│       ├── main.py
-│       ├── api/
-│       ├── cli/
-│       ├── core/
-│       └── utils/
-│
-├── tests/
-│   ├── conftest.py
-│   └── test_helpers.py
-│
-├── .env.example
-├── .gitignore
-├── CHANGELOG.md
-├── LICENSE
-├── README.md
-├── pyproject.toml
-├── requirements.txt
-└── requirements-dev.txt
----
 
 # 🏛️ Architecture
 
